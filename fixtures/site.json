@@ -1,0 +1,28 @@
+{
+  "benches": {
+    "A": [
+      1,
+      2
+    ],
+    "B": [
+      1
+    ]
+  },
+  "circuits": {
+    "shared": 60,
+    "independent": 20
+  },
+  "plants": {
+    "K1": {
+      "min": 120,
+      "max": 70,
+      "continuous_s": 40
+    },
+    "K2": {
+      "min": 90,
+      "max": 60,
+      "continuous_s": 20
+    }
+  },
+  "max_gap_s": 5
+}
